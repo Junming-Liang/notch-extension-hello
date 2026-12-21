@@ -6,4 +6,4 @@ On macOS: `bash Tools/build-fixture.sh`, then import the output directory into N
 
 Input: JSON line with type `hello`, protocolVersion `1`, requestID string. Output: same requestID and type/protocol plus message/title/subtitle/progress. EOF ends the process. Host termination stops it.
 
-CI builds and validates the real response. It does not publish or sign releases. Licensed under MIT; see `LICENSE`.
+CI builds and validates the real response. It does not publish or sign releases. Licensed under MITNC-1.0; see `LICENSE`.
